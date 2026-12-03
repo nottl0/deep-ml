@@ -14,8 +14,8 @@ def scaled_dot_product_attention(Q: np.ndarray, K: np.ndarray, V: np.ndarray, ma
         Tuple of (output, attention_weights)
     """
     def softmax(values):
-        minval = np.min(values)
-        return np.exp(values)/(np.sum(np.exp(values)) + 10**-6)
+        maxval = np.max(values)
+        return np.exp(values-maxval)/(np.sum(np.exp(values-maxval)) + 10**-6)
 
     attn_scores = np.matmul(Q, K.T)
     if mask is not None:

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T15:59:47.494Z",
+  "generated_at": "2026-12-03T16:02:38.188Z",
   "items": {
     "problem:6": {
       "kind": "problem",
@@ -23,7 +23,7 @@
       "url": "https://www.deep-ml.com/problems/490",
       "path": "problems/0490-build-scaled-dot-product-attention",
       "first_solved_at": "2026-12-03T15:59:46.069Z",
-      "last_pushed_at": "2026-12-03T15:59:46.069Z",
+      "last_pushed_at": "2026-12-03T16:02:37.166Z",
       "language": "python",
       "lines": 37
     }
